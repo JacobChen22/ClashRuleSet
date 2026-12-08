@@ -38,6 +38,9 @@ DOMAIN-SUFFIX,usefathom.com
 DOMAIN-SUFFIX,console.anthropic.com
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
 
 #muse
 DOMAIN-SUFFIX,muse.ai

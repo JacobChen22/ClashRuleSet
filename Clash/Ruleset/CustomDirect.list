@@ -1,0 +1,11 @@
+# 自定义直连规则
+DOMAIN-SUFFIX,wise.com
+
+# LARK
+DOMAIN-SUFFIX,larksuite.com
+IP-CIDR,39.105.247.0/24,no-resolve
+IP-CIDR,101.133.204.0/24,no-resolve
+IP-CIDR,47.113.78.0/24,no-resolve
+IP-CIDR,34.92.178.0/24,no-resolve
+IP-CIDR,13.214.1.0/24,no-resolve
+IP-CIDR,52.77.25.0/24,no-resolve
