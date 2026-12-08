@@ -1,6 +1,36 @@
-# 通用 Google 服务（从 AiDomain.list 拆分，保留 Gemini 与 Antigravity 在美区 AI）
+# Google 全系服务（含通用 Google、Gemini、Antigravity，统一从 AiDomain.list 拆分至香港节点）
+# Google Gemini
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
+DOMAIN-KEYWORD,generativelanguage
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,makersuite.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,waa-pa.clients6.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,people-pa.clients6.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,gstatic.com
+
+# Antigravity
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-KEYWORD,antigravity
+PROCESS-NAME,Antigravity Helper
+PROCESS-NAME,Antigravity Helper (Renderer)
+PROCESS-NAME,Antigravity Helper (GPU)
+PROCESS-NAME,Antigravity Helper (Plugin)
+PROCESS-NAME,language_server
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 
 # 内容：Google
 DOMAIN-KEYWORD,gmail
