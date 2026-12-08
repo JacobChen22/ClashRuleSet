@@ -1,6 +1,6 @@
 # Clash 分流规则，重点分流 AI 服务、字节海外 AI 服务 、 WEB3 应用、教育类 APP、开发者常用下载节点等分流服务
 
-> 本项目基于 ACL4SSR 项目进行修改，用于个人使用
+> 本项目基于 ACL4SSR 及 [szkane/ClashRuleSet](https://github.com/szkane/ClashRuleSet) 独立导入并修改，用于个人使用
 
 # 重点个性化分流规则介绍
 
@@ -41,6 +41,6 @@ Hysteria2 协议本身确实是用 UDP 发包给服务器的（这是底层的�
 
 在订阅的 URL 上增加 config=[替换成下面 ini,或自定义]
 
-[https://raw.githubusercontent.com/szkane/ClashRuleSet/main/Clash/kclash.ini](https://raw.githubusercontent.com/szkane/ClashRuleSet/main/Clash/kclash.ini)
+[https://raw.githubusercontent.com/JacobChen22/ClashRuleSet/main/Clash/kclash.ini](https://raw.githubusercontent.com/JacobChen22/ClashRuleSet/main/Clash/kclash.ini)
 
-订阅地址后面增加：`&config=https%3A%2F%2Fraw.githubusercontent.com%2Fszkane%2FClashRuleSet%2Frefs%2Fheads%2Fmain%2FClash%2Fkclash.ini`
+订阅地址后面增加：`&config=https%3A%2F%2Fraw.githubusercontent.com%2FJacobChen22%2FClashRuleSet%2Frefs%2Fheads%2Fmain%2FClash%2Fkclash.ini`
