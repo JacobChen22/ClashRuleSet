@@ -1,4 +1,4 @@
-# 通用 Google 服务（走香港节点；Gemini 与 Antigravity 已拆至 GoogleAI.list 走新加坡节点）
+# 通用 Google 服务（走新加坡节点；Gemini 与 Antigravity 已合回 AiDomain.list 走美区AI）
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,gstatic.com
 
