@@ -84,10 +84,6 @@ PROCESS-NAME,Claude Helper (Renderer)
 DOMAIN-SUFFIX,usefathom.com
 DOMAIN-SUFFIX,console.anthropic.com
 
-#muse
-DOMAIN-SUFFIX,muse.ai
-
-
 #recraft
 DOMAIN-SUFFIX,recraft.ai
 
@@ -156,7 +152,6 @@ DOMAIN-SUFFIX,a.config.skype.com
 DOMAIN-SUFFIX,b.config.skype.com
 DOMAIN-SUFFIX,platform.bing.com
 DOMAIN-SUFFIX,microsofttranslator.com
-DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,delve.office.com
 DOMAIN-SUFFIX,uservoice.com
 DOMAIN-SUFFIX,cdn.office.net
